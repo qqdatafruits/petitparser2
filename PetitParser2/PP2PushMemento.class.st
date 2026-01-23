@@ -1,6 +1,6 @@
 Class {
-	#name : #PP2PushMemento,
-	#superclass : #Object,
+	#name : 'PP2PushMemento',
+	#superclass : 'Object',
 	#instVars : [
 		'position',
 		'stackSize'
@@ -8,22 +8,22 @@ Class {
 	#category : 'PetitParser2-Context'
 }
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 PP2PushMemento >> position [
 	^ position
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 PP2PushMemento >> position: anObject [
 	position := anObject
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 PP2PushMemento >> stackSize [
 	^ stackSize
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 PP2PushMemento >> stackSize: anObject [
 	stackSize := anObject
 ]

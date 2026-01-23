@@ -1,10 +1,10 @@
 Class {
-	#name : #PP2PushMemoization,
-	#superclass : #PP2Memoization,
+	#name : 'PP2PushMemoization',
+	#superclass : 'PP2Memoization',
 	#category : 'PetitParser2-Context'
 }
 
-{ #category : #memoization }
+{ #category : 'memoization' }
 PP2PushMemoization >> remember: context [
 	"TODO JK: make it working with other than default stacks"
 	^ PP2PushMemento new 
@@ -14,7 +14,7 @@ PP2PushMemoization >> remember: context [
 	
 ]
 
-{ #category : #memoization }
+{ #category : 'memoization' }
 PP2PushMemoization >> restore: context from: memento [
 	context restorePosition: memento position.
 	context defaultStack size > memento stackSize ifTrue: [ 	

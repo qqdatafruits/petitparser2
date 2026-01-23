@@ -2,12 +2,12 @@
 Default strategy for PP2PossesiveRepeatingNode.
 "
 Class {
-	#name : #PP2PossesiveRepeating,
-	#superclass : #PP2Strategy,
-	#category : #'PetitParser2-Strategies'
+	#name : 'PP2PossesiveRepeating',
+	#superclass : 'PP2Strategy',
+	#category : 'PetitParser2-Strategies'
 }
 
-{ #category : #parsing }
+{ #category : 'parsing' }
 PP2PossesiveRepeating >> parseOn: context [
 	| memento elements retval |
 	elements := OrderedCollection new.

@@ -1,10 +1,10 @@
 Class {
-	#name : #PP2Match,
-	#superclass : #PP2Strategy,
+	#name : 'PP2Match',
+	#superclass : 'PP2Strategy',
 	#category : 'PetitParser2-Context'
 }
 
-{ #category : #parsing }
+{ #category : 'parsing' }
 PP2Match >> parseOn: context [
 	| retval stackTop memento stack |
 	memento := self remember: context.

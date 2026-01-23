@@ -1,9 +1,9 @@
 Trait {
-	#name : #TPP2Debuggable,
+	#name : 'TPP2Debuggable',
 	#category : 'PetitParser2-Core'
 }
 
-{ #category : #debugging }
+{ #category : 'debugging' }
 TPP2Debuggable >> debugResult [
 	self explicitRequirement
 ]

@@ -2,12 +2,12 @@
 Default strategy for PP2OptionalNode.
 "
 Class {
-	#name : #PP2Optional,
-	#superclass : #PP2Strategy,
-	#category : #'PetitParser2-Strategies'
+	#name : 'PP2Optional',
+	#superclass : 'PP2Strategy',
+	#category : 'PetitParser2-Strategies'
 }
 
-{ #category : #parsing }
+{ #category : 'parsing' }
 PP2Optional >> parseOn: aPP2Context [
 	| memento retval |
 	memento := aPP2Context remember.
@@ -18,7 +18,7 @@ PP2Optional >> parseOn: aPP2Context [
 
 ]
 
-{ #category : #'as yet unclassified' }
+{ #category : 'as yet unclassified' }
 PP2Optional >> parsingGuard: classification [
 	^ (super parsingGuard: classification)
 		retval: nil

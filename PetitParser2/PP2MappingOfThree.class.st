@@ -1,10 +1,10 @@
 Class {
-	#name : #PP2MappingOfThree,
-	#superclass : #PP2Mapping,
+	#name : 'PP2MappingOfThree',
+	#superclass : 'PP2Mapping',
 	#category : 'PetitParser2-Strategies'
 }
 
-{ #category : #'as yet unclassified' }
+{ #category : 'as yet unclassified' }
 PP2MappingOfThree >> parseOn: context [
 	| retval |
 	^ (retval := node child parseOn: context) isPetit2Success

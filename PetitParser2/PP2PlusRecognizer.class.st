@@ -1,10 +1,10 @@
 Class {
-	#name : #PP2PlusRecognizer,
-	#superclass : #PP2PossesiveRepeating,
+	#name : 'PP2PlusRecognizer',
+	#superclass : 'PP2PossesiveRepeating',
 	#category : 'PetitParser2-Strategies'
 }
 
-{ #category : #parsing }
+{ #category : 'parsing' }
 PP2PlusRecognizer >> parseOn: aPP2Context [
 	| retval |
 		

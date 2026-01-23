@@ -2,12 +2,12 @@
 Default strategy for PP2Sequence.
 "
 Class {
-	#name : #PP2Sequence,
-	#superclass : #PP2Strategy,
-	#category : #'PetitParser2-Strategies'
+	#name : 'PP2Sequence',
+	#superclass : 'PP2Strategy',
+	#category : 'PetitParser2-Strategies'
 }
 
-{ #category : #parsing }
+{ #category : 'parsing' }
 PP2Sequence >> parseOn: context [
 	| retval elements memento |
 

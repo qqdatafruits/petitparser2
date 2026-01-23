@@ -2,12 +2,12 @@
 Default strategy for PP2NotNode.
 "
 Class {
-	#name : #PP2Not,
-	#superclass : #PP2Strategy,
-	#category : #'PetitParser2-Strategies'
+	#name : 'PP2Not',
+	#superclass : 'PP2Strategy',
+	#category : 'PetitParser2-Strategies'
 }
 
-{ #category : #parsing }
+{ #category : 'parsing' }
 PP2Not >> parseOn: context [
 	| memento retval |
 	memento := self remember: context.

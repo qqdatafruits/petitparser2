@@ -1,12 +1,12 @@
 Trait {
-	#name : #TPP2NullProfiling,
+	#name : 'TPP2NullProfiling',
 	#category : 'PetitParser2-Strategies'
 }
 
-{ #category : #profiling }
+{ #category : 'profiling' }
 TPP2NullProfiling >> cacheHit: context [
 ]
 
-{ #category : #profiling }
+{ #category : 'profiling' }
 TPP2NullProfiling >> invocation [
 ]

@@ -1,15 +1,15 @@
 Class {
-	#name : #PP2Memoization,
-	#superclass : #Object,
+	#name : 'PP2Memoization',
+	#superclass : 'Object',
 	#category : 'PetitParser2-Context'
 }
 
-{ #category : #memoization }
+{ #category : 'memoization' }
 PP2Memoization >> remember: context [
 	self subclassResponsibility 
 ]
 
-{ #category : #memoization }
+{ #category : 'memoization' }
 PP2Memoization >> restore: context from: memento [
 	self subclassResponsibility 
 ]
